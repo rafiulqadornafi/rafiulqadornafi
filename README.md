@@ -20,6 +20,9 @@
   <img src="https://img.shields.io/badge/🌐_Portfolio-Visit_My_Website-0A66C2?style=for-the-badge" alt="Portfolio"/>
 </a>
 
+<a href="https://wa.me/qr/MV2Z72HWCIQZD1">
+  <img src="https://img.shields.io/badge/WhatsApp-Chat_With_Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+</a>
 <a href="https://github.com/rafiulqadornafi">
   <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
