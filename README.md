@@ -22,7 +22,13 @@
 
 <a href="https://wa.me/qr/MV2Z72HWCIQZD1">
   <img src="https://img.shields.io/badge/WhatsApp-Chat_With_Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+
+
+<a href="https://www.linkedin.com/in/rafiul-qador-nafi-37a537370/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=555555" alt="LinkedIn"/>
 </a>
+
+
 <a href="https://github.com/rafiulqadornafi">
   <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
