@@ -208,8 +208,9 @@ A Flutter-based mobile application project focused on daily planning and task ma
 
 A web development project focused on building an online shopping experience.
 
-**Category:** Web Development
+**Category:** Fronted  Web Development
 
+[![Visit Website](https://img.shields.io/badge/LIVE_WEBSITE-Visit_Project-0A66C2?style=for-the-badge)](https://rafiulqadornafi.github.io/Business-Website/)
 ---
 
 ### 🤖 AI Automation Projects
