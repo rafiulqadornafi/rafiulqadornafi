@@ -28,7 +28,9 @@
   <img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=555555" alt="LinkedIn"/>
 </a>
 
-
+<a href="https://www.facebook.com/share/1AFLcp4Dbm/">
+  <img src="https://img.shields.io/badge/Facebook-Connect_With_Me-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
+</a>
 <a href="https://github.com/rafiulqadornafi">
   <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
