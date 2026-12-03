@@ -248,6 +248,9 @@ alt="Most Used Languages"
 <a href="https://rafiulqadornafi.github.io/MY-Portfolio-Website/">
   <img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
+<a href="https://www.linkedin.com/in/rafiul-qador-nafi-37a537370/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=555555" alt="LinkedIn"/>
+</a>
 
 <a href="https://github.com/rafiulqadornafi">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
