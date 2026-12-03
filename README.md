@@ -204,11 +204,11 @@ A Flutter-based mobile application project focused on daily planning and task ma
 
 ---
 
-### 🛒 E-commerce Website
+### 🏢 Business Website
 
-A web development project focused on building an online shopping experience.
+A professional business website designed to showcase services and provide a modern online experience.
 
-**Category:** Fronted  Web Development
+**Technologies:** HTML, CSS, JavaScript
 
 [![Visit Website](https://img.shields.io/badge/LIVE_WEBSITE-Visit_Project-0A66C2?style=for-the-badge)](https://rafiulqadornafi.github.io/Business-Website/)
 ---
