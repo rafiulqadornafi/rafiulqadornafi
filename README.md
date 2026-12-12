@@ -16,9 +16,7 @@
 
 <br>
 
-<a href="https://rafiulqadornafi.github.io/My-Final-Portfolio-Website-/"
-   target="_blank" rel="noopener noreferrer">
-</a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-0A66C2?style=for-the-badge)](https://rafiulqadornafi.github.io/My-Final-Portfolio-Website-/)
 
 <a href="https://wa.me/qr/MV2Z72HWCIQZD1">
   <img src="https://img.shields.io/badge/WhatsApp-Chat_With_Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
