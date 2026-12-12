@@ -16,8 +16,12 @@
 
 <br>
 
-<a href="[https://rafiulqadornafi.github.io/MY-Portfolio-Website/](https://rafiulqadornafi.github.io/My-Final-Portfolio-Website-/)">
-  <img src="https://img.shields.io/badge/🌐_Portfolio-Visit_My_Website-0A66C2?style=for-the-badge" alt="Portfolio"/>
+<a href="https://rafiulqadornafi.github.io/My-Final-Portfolio-Website-/"
+   target="_blank" rel="noopener noreferrer">
+
+    <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-0A66C2?style=for-the-badge"
+         alt="Portfolio"/>
+
 </a>
 
 <a href="https://wa.me/qr/MV2Z72HWCIQZD1">
