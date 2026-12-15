@@ -197,7 +197,8 @@ A responsive personal portfolio showcasing my skills, projects and development j
 
 ### 📱 Flutter Apps
 
-#### https://icons8.com/icon/XbkA4ZAheeHU/university  Smart Portal App
+####<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/174ef625-cb27-4965-bc14-be4d40f5071e" />
+ Smart Portal App
 
 A Flutter-based Smart Portal mobile application designed to provide users with a simple and user-friendly digital portal experience.
 
