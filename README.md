@@ -184,7 +184,7 @@ I'm passionate about understanding cybersecurity, protecting digital systems and
 ---
 
 ## 🚀 Featured Projects
-
+###   🖥️ — Frontend Project
 #### 🌐 Personal Portfolio Website
 
 A responsive personal portfolio showcasing my skills, projects and development journey.
@@ -194,7 +194,7 @@ A responsive personal portfolio showcasing my skills, projects and development j
 [![Live Website](https://img.shields.io/badge/Live_Website-Visit_Portfolio-0A66C2?style=for-the-badge)](https://rafiulqadornafi.github.io/MY-Portfolio-Website/)
 
 ---
-### 🏢 Business Website
+#### 🏢 Business Website
 
 A professional business website designed to showcase services and provide a modern online experience.
 
@@ -203,7 +203,7 @@ A professional business website designed to showcase services and provide a mode
 [![Visit Website](https://img.shields.io/badge/LIVE_WEBSITE-Visit_Project-0A66C2?style=for-the-badge)](https://rafiulqadornafi.github.io/Business-Website/)
 ---
 
-## 📱 Flutter Mobile Apps
+### 📱 Flutter Mobile Apps
 
 #### 🏛️ University Portal App
 
