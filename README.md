@@ -195,16 +195,13 @@ A responsive personal portfolio showcasing my skills, projects and development j
 
 ---
 
-### 📱 Flutter Mobile Apps
-A Flutter-based mobile application project focused on daily planning and task management.
+### 📱 Flutter Apps
 
-**Technology:** Flutter & Dart
-
-#### Smart Portal App
+#### https://icons8.com/icon/XbkA4ZAheeHU/university  Smart Portal App
 
 A Flutter-based Smart Portal mobile application designed to provide users with a simple and user-friendly digital portal experience.
 
-**Technologies:** Flutter, Dart
+*Technologies:* Flutter, Dart
 
 <p align="left">
   <a href="https://github.com/rafiulqadornafi/University-Portal-apps-flutter/tree/main">
