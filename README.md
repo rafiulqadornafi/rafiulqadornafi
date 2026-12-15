@@ -195,11 +195,27 @@ A responsive personal portfolio showcasing my skills, projects and development j
 
 ---
 
-### 📱 Flutter Daily Planner
-
+### 📱 Flutter Mobile Apps
 A Flutter-based mobile application project focused on daily planning and task management.
 
 **Technology:** Flutter & Dart
+
+#### Smart Portal App
+
+A Flutter-based Smart Portal mobile application designed to provide users with a simple and user-friendly digital portal experience.
+
+**Technologies:** Flutter, Dart
+
+<p align="left">
+  <a href="https://github.com/rafiulqadornafi/University-Portal-apps-flutter/tree/main">
+    <img src="https://img.shields.io/badge/SOURCE_CODE-View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
+  </a>
+  <a href="https://drive.google.com/file/d/1XKMEilcSwjzF0_lcfGfmhx1arIBU6Gyd/view?usp=sharing">
+    <img src="https://img.shields.io/badge/DOWNLOAD_APP-Download_APK-2EA44F?style=for-the-badge&logo=android&logoColor=white" alt="Download App" />
+  </a>
+</p>
+
+---
 
 ---
 
