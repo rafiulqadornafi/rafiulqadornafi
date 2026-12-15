@@ -124,21 +124,6 @@ I'm passionate about understanding cybersecurity, protecting digital systems and
 
 ### 📱 Mobile App Development
 
-### 📱 Smart Portal App
-
-A Flutter-based Smart Portal application designed to provide users with a simple and user-friendly platform.
-
-**Technologies:** Flutter, Dart
-
-<p align="left">
-  <a href="https://github.com/rafiulqadornafi/University-Portal-apps-flutter/tree/main">
-    <img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
-  </a>
-  <a href="https://drive.google.com/file/d/1XKMEilcSwjzF0_lcfGfmhx1arIBU6Gyd/view?usp=sharing">
-    <img src="https://img.shields.io/badge/DOWNLOAD_APP-APK-2EA44F?style=for-the-badge&logo=android&logoColor=white" alt="Download App" />
-  </a>
-</p>
-
 ### 🤖 AI & Automation
 
 ![AI Automation](https://img.shields.io/badge/AI_Automation-6C3FC5?style=for-the-badge)
