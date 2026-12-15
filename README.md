@@ -194,8 +194,16 @@ A responsive personal portfolio showcasing my skills, projects and development j
 [![Live Website](https://img.shields.io/badge/Live_Website-Visit_Portfolio-0A66C2?style=for-the-badge)](https://rafiulqadornafi.github.io/MY-Portfolio-Website/)
 
 ---
+### 🏢 Business Website
 
-### 📱 Flutter Mobile Apps
+A professional business website designed to showcase services and provide a modern online experience.
+
+**Technologies:** HTML, CSS, JavaScript
+
+[![Visit Website](https://img.shields.io/badge/LIVE_WEBSITE-Visit_Project-0A66C2?style=for-the-badge)](https://rafiulqadornafi.github.io/Business-Website/)
+---
+
+## 📱 Flutter Mobile Apps
 
 #### 🏛️ University Portal App
 
@@ -215,16 +223,6 @@ A Flutter-based Smart Portal mobile application designed to provide users with a
 
 ---
 
----
-
-### 🏢 Business Website
-
-A professional business website designed to showcase services and provide a modern online experience.
-
-**Technologies:** HTML, CSS, JavaScript
-
-[![Visit Website](https://img.shields.io/badge/LIVE_WEBSITE-Visit_Project-0A66C2?style=for-the-badge)](https://rafiulqadornafi.github.io/Business-Website/)
----
 
 ### 🤖 AI Automation Projects
 
