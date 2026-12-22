@@ -253,6 +253,18 @@ An Android student portal app for AIUB with Student, Faculty & Admin login, prof
 
 ---
 
+## 🤖 Machine Learning (ML) Projects
+
+#### 🚦 Traffic Object Detection (Computer Vision)
+
+Real-time object detection on Dhaka traffic video — detecting buses, cars, trucks and people with confidence scores using Python and YOLO.
+
+![Traffic Object Detection Demo](traffic_object_detection_small.gif)
+
+**Technologies:** Python, YOLO, OpenCV, Computer Vision, Machine Learning
+
+---
+
 ### 🤖 AI Automation Projects
 
 Exploring automated workflows and AI-powered solutions to improve productivity.
