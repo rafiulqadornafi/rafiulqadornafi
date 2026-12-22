@@ -221,8 +221,22 @@ A Flutter-based Smart Portal mobile application designed to provide users with a
   </a>
 </p>
 
----
+#### 🍔 Food Delivery Made by Nafi
 
+A Bengali food delivery Android app with online menu and order sync, a password-protected admin panel for prices, ratings, discounts and today's offer, and a Bengali AI voice assistant.
+
+*Technologies:* Android (Java), HTML, CSS, JavaScript, Firebase Realtime Database
+
+<p align="left">
+  <a href="https://github.com/rafiulqadornafi/food-delivery-made-by-nafi">
+    <img src="https://img.shields.io/badge/SOURCE_CODE-View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
+  </a>
+  <a href="https://drive.google.com/file/d/1GCtLCQ69nD6posN0okncUb_Fvhv3KM5d/view?usp=drivesdk">
+    <img src="https://img.shields.io/badge/DOWNLOAD_APP-Download_APK-2EA44F?style=for-the-badge&logo=android&logoColor=white" alt="Download App" />
+  </a>
+</p>
+
+---
 
 ### 🤖 AI Automation Projects
 
