@@ -225,7 +225,7 @@ An offline Android task alarm app. Save a task with a start and end date/time, a
 
 *Technologies:* Android (Java), SQLite
 
-<p align="left"><a href="https://github.com/rafiulqadornafi/task-alarm"><img src="https://img.shields.io/badge/SOURCE_CODE-View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a></p>
+<p align="left"><a href="https://github.com/rafiulqadornafi/task-alarm"><img src="https://img.shields.io/badge/SOURCE_CODE-View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a> <a href="https://drive.google.com/file/d/1apVoRcHbAWVFYmB9RZmDY55G8JfRYODn/view?usp=drivesdk"><img src="badges/download-app.svg" alt="Download App"/></a></p>
 
 ---
 
