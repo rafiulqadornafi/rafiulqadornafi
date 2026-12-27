@@ -251,6 +251,18 @@ An Android student portal app for AIUB with Student, Faculty & Admin login, prof
   </a>
 </p>
 
+#### ⏰ Task Alarm
+
+An offline Android task alarm app. Save a task with a start and end date/time, and the alarm rings when the end time arrives, showing the task large on the screen. Choose your favourite song from your phone as the alarm tone — no internet needed.
+
+*Technologies:* Android (Java), SQLite
+
+<p align="left">
+  <a href="https://github.com/rafiulqadornafi/task-alarm">
+    <img src="https://img.shields.io/badge/SOURCE_CODE-View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
+  </a>
+</p>
+
 ---
 
 ## 🤖 Machine Learning (ML) Projects
