@@ -180,7 +180,7 @@ A complete university portal for American International University-Bangladesh (A
 
 **Technologies:** React, Vite, Tailwind CSS, React Router
 
-<p align="left"><a href="https://github.com/rafiulqadornafi/aiub-university-website"><img src="https://img.shields.io/badge/SOURCE_CODE-View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a> <a href="https://aiub-university-website.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Website-0A66C2?style=for-the-badge" alt="Live Demo"/></a></p>
+<p align="left"><a href="https://github.com/rafiulqadornafi/aiub-university-website"><img src="badges/source-code.svg" alt="Source Code"/></a> <a href="https://aiub-university-website.vercel.app"><img src="badges/live-demo.svg" alt="Live Demo"/></a></p>
 
 ---
 #### 🏢 Business Website
@@ -189,7 +189,7 @@ A professional business website designed to showcase services and provide a mode
 
 **Technologies:** HTML, CSS, JavaScript
 
-[![Visit Website](https://img.shields.io/badge/LIVE_WEBSITE-Visit_Project-0A66C2?style=for-the-badge)](https://rafiulqadornafi.github.io/Business-Website/)
+<p align="left"><a href="https://github.com/rafiulqadornafi/Business-Website"><img src="badges/source-code.svg" alt="Source Code"/></a> <a href="https://rafiulqadornafi.github.io/Business-Website/"><img src="badges/live-demo.svg" alt="Live Demo"/></a></p>
 ---
 
 ### 📱 Flutter Mobile Apps
