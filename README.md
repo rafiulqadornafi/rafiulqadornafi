@@ -258,7 +258,7 @@ Exploring automated workflows and AI-powered solutions to improve productivity.
 <div align="center">
 
 <img
-src="https://github-readme-stats.vercel.app/api?username=rafiulqadornafi&show_icons=true&theme=tokyonight&hide_border=true"
+src="badges/github-stats.svg"
 alt="GitHub Statistics"
 />
 
