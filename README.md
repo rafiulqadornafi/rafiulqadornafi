@@ -227,6 +227,14 @@ An offline Android task alarm app. Save a task with a start and end date/time, a
 
 <p align="left"><a href="https://github.com/rafiulqadornafi/task-alarm"><img src="https://img.shields.io/badge/SOURCE_CODE-View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a> <a href="https://drive.google.com/file/d/1apVoRcHbAWVFYmB9RZmDY55G8JfRYODn/view?usp=drivesdk"><img src="badges/download-app.svg" alt="Download App"/></a></p>
 
+#### 🥷 Nafi Shadow Fight
+
+A silhouette fighting game for Android with 4 selectable characters, smart enemy AI, epic background music and smooth touch controls — punch, kick, weapon attacks, block, roll and magic special moves in best-of-3 rounds.
+
+*Technologies:* JavaScript, Android
+
+<p align="left"><a href="https://github.com/rafiulqadornafi/nafi-shadow-fight"><img src="badges/source-code.svg" alt="Source Code"/></a> <a href="https://drive.google.com/file/d/1qPrzCCyyKCk2lRYQx1jAEPACdnoP447n/view?usp=drivesdk"><img src="badges/download-app.svg" alt="Download App"/></a></p>
+
 ---
 
 ## 🤖 Machine Learning (ML) Projects
