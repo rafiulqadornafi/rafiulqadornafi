@@ -174,13 +174,13 @@ I'm passionate about understanding cybersecurity, protecting digital systems and
 
 ## 🚀 Featured Projects
 ###   🖥️ — Frontend Project
-#### 🌐 Personal Portfolio Website
+#### 🎓 AIUB University Website
 
-A responsive personal portfolio showcasing my skills, projects and development journey.
+A complete university portal for American International University-Bangladesh (AIUB) with Home, Academics, Admissions, Faculty, Notices and Contact pages, program search and filters, an FAQ accordion and a validated contact form.
 
-**Technologies:** HTML, CSS, JavaScript
+**Technologies:** React, Vite, Tailwind CSS, React Router
 
-[![Live Website](https://img.shields.io/badge/Live_Website-Visit_Portfolio-0A66C2?style=for-the-badge)](https://rafiulqadornafi.github.io/MY-Portfolio-Website/)
+<p align="left"><a href="https://github.com/rafiulqadornafi/aiub-university-website"><img src="https://img.shields.io/badge/SOURCE_CODE-View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a> <a href="https://aiub-university-website.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Website-0A66C2?style=for-the-badge" alt="Live Demo"/></a></p>
 
 ---
 #### 🏢 Business Website
