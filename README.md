@@ -237,6 +237,18 @@ A silhouette fighting game for Android with 4 selectable characters, smart enemy
 
 ---
 
+## 🐍 Python Projects
+
+#### 🥷 Nafi Shadow Fight — Python Edition
+
+A silhouette fighting game built with Python and Pygame — 4 selectable characters, smart enemy AI up to Shadow Master, best-of-3 rounds, combo counter, slow-motion K.O., particles, procedural music and fight sounds, with punch, kick, weapon, block, roll and magic moves.
+
+*Technologies:* Python, Pygame
+
+<p align="left"><a href="https://github.com/rafiulqadornafi/nafi-shadow-fight-python"><img src="badges/source-code.svg" alt="Source Code"/></a></p>
+
+---
+
 ## 🤖 Machine Learning (ML) Projects
 
 #### 🚦 Traffic Object Detection (Computer Vision)
