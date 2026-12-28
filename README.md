@@ -249,6 +249,18 @@ A silhouette fighting game built with Python and Pygame — 4 selectable charact
 
 ---
 
+## 🟨 JavaScript Projects
+
+#### 🎮 Nafi 3D World
+
+A 3D cartoon adventure game built with JavaScript and Three.js — explore a cartoon village with houses, a castle and a pond, collect coins and gems, fight ghost enemies with your sword and face the crowned Boss Ghost, with touch joystick controls, quest chain, HUD and minimap.
+
+*Technologies:* JavaScript, Three.js, Android
+
+<p align="left"><a href="https://github.com/rafiulqadornafi/nafi-3d-world"><img src="badges/source-code.svg" alt="Source Code"/></a> <a href="https://github.com/rafiulqadornafi/nafi-3d-world/releases/download/v1.1/Nafi3DWorld.apk"><img src="badges/download-app.svg" alt="Download App"/></a></p>
+
+---
+
 ## 🤖 Machine Learning (ML) Projects
 
 #### 🚦 Traffic Object Detection (Computer Vision)
