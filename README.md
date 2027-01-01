@@ -192,6 +192,16 @@ A professional business website designed to showcase services and provide a mode
 <p align="left"><a href="https://github.com/rafiulqadornafi/Business-Website"><img src="badges/source-code.svg" alt="Source Code"/></a> <a href="https://rafiulqadornafi.github.io/Business-Website/"><img src="badges/live-demo.svg" alt="Live Demo"/></a></p>
 ---
 
+### 🛒 Full Stack Projects
+#### 🏠 Home of Edges — Full Stack E-commerce
+
+A full-stack e-commerce website and Android app for baby products with a Firebase backend, admin panel, live product, category and banner management, flash sale timer, cart, checkout with Cash on Delivery, bKash, Nagad and Visa options, order management and order tracking — synced between website and app.
+
+**Technologies:** HTML, CSS, JavaScript, Firebase Realtime Database, Firebase Authentication, Vercel, Android
+
+<p align="left"><a href="https://github.com/rafiulqadornafi/home-of-edges"><img src="badges/source-code.svg" alt="Source Code"/></a> <a href="https://homeofedges.vercel.app"><img src="badges/live-demo.svg" alt="Live Demo"/></a> <a href="https://homeofedges.vercel.app/HomeOfEdges.apk"><img src="badges/download-app.svg" alt="Download App"/></a></p>
+---
+
 ### 📱 Flutter Mobile Apps
 
 #### 🏛️ University Portal App
